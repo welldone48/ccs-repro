@@ -3,7 +3,7 @@
 Reproducibility bundle for the paper **"Risk-Controlled Selective Segmentation
 with Size-Conditional Guarantees."**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141897.svg)](https://doi.org/10.5281/zenodo.25141897)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141896.svg)](https://doi.org/10.5281/zenodo.25141896)
 
 The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 8.7 MB). It
 contains:
