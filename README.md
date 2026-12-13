@@ -1,14 +1,15 @@
-# CCS: Coverage-Controlled Skin Lesion Segmentation
+# Risk-Controlled Selective Segmentation (RCSS)
 
-Reproducibility bundle for the paper **"Coverage-Controlled Skin Lesion
-Segmentation with Marginal, Size-Conditional, and Lesion-Level Risk
-Guarantees."**
+Reproducibility bundle for the paper **"Risk-Controlled Selective Segmentation
+with Size-Conditional Guarantees."**
 
-The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 8 MB). It
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141897.svg)](https://doi.org/10.5281/zenodo.25141897)
+
+The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 8.7 MB). It
 contains:
 
-- training, threshold-count, CRC, PAC, tail, lesion-level, selective, and
-  ISIC 2017 code;
+- training, threshold-count, CRC, PAC, tail, lesion-level, selective/RCSS,
+  adaptive group-set, corruption-stress, and ISIC 2017 code;
 - `counts_and_areas.zip` with the saved per-image counts and area arrays, so
   the CRC tables can be regenerated on CPU without training or inference;
 - a Dockerfile, `requirements.txt`, an MIT license, a data-source list, and
