@@ -5,6 +5,9 @@ with Size-Conditional Guarantees."**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141896.svg)](https://doi.org/10.5281/zenodo.25141896)
 
+Software Heritage archive of v1.1.9: `swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34`
+(https://archive.softwareheritage.org/swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34).
+
 The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 8.7 MB). It
 contains:
 
