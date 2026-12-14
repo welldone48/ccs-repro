@@ -12,6 +12,9 @@ contains:
   adaptive group-set, corruption-stress, and ISIC 2017 code;
 - `counts_and_areas.zip` with the saved per-image counts and area arrays, so
   the CRC tables can be regenerated on CPU without training or inference;
+- seed-replication logs for HC18/ACDC/BUSI (training seeds 123 and 2024) and
+  for the ISIC 2018 conditional-selective RCSS, plus `extra_baselines.py` for
+  the plug-in, grid-resolution, and composition-shift checks (Supplement S33);
 - a Dockerfile, `requirements.txt`, an MIT license, a data-source list, and
   expected reference values for the main tables.
 
