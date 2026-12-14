@@ -15,6 +15,9 @@ contains:
 - seed-replication logs for HC18/ACDC/BUSI (training seeds 123 and 2024) and
   for the ISIC 2018 conditional-selective RCSS, plus `extra_baselines.py` for
   the plug-in, grid-resolution, and composition-shift checks (Supplement S33);
+- a threshold-grid audit (Supplement S34): fine-grid scripts and logs showing
+  that the apparent strict-budget collapse of nnU-Net, DeepLabV3, and Swin-T
+  U-Net on the 0.01 grid is a resolution artifact;
 - a Dockerfile, `requirements.txt`, an MIT license, a data-source list, and
   expected reference values for the main tables.
 
