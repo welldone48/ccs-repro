@@ -5,9 +5,9 @@ with Size-Conditional Guarantees."**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141896.svg)](https://doi.org/10.5281/zenodo.25141896)
 
-Software Heritage archive of v1.1.9: `swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34`
-(https://archive.softwareheritage.org/swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34).
-Latest bundle: v1.2.0 (fine-grid seed replication and 296-point dense-grid convergence).
+Software Heritage archive of v1.2.0: `swh:1:snp:8d998ce3f1b166f7022db58c70c3b5ffa796d1a3`
+(https://archive.softwareheritage.org/swh:1:snp:8d998ce3f1b166f7022db58c70c3b5ffa796d1a3).
+Previous snapshot (v1.1.9): `swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34`.
 
 The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 13 MB). It
 contains:
