@@ -99,10 +99,14 @@ def main():
         print("dry run: token accepted, record reachable; nothing uploaded")
         return
     new = call("POST", f"{BASE}/deposit/depositions/{a.prev_id}/actions/newversion", a.token)
-    dep = call("GET", new["links"]["newversion"], a.token)
-    dep_id = dep["id"]
+    dep_id = new["id"]
+    dep = call("GET", f"{BASE}/deposit/depositions/{dep_id}", a.token)
     bucket = dep["links"]["bucket"]
     print("new deposition:", dep_id)
+    # a new-version draft inherits the previous version's files; replace them
+    for f in dep.get("files", []):
+        call("DELETE", f"{BASE}/deposit/depositions/{dep_id}/files/{f['id']}", a.token)
+        print("removed old file:", f.get("filename"))
     sha = hashlib.sha256(open(a.zip, "rb").read()).hexdigest()
     size = os.path.getsize(a.zip)
     with open(a.zip, "rb") as fh:
@@ -113,9 +117,11 @@ def main():
     with urllib.request.urlopen(req, timeout=600) as resp:
         up = json.loads(resp.read().decode("utf-8"))
     print("uploaded:", up.get("checksum"), "bytes", size, "sha256", sha)
-    meta = {"metadata": {"version": "1.2.0", "title": rec.get("metadata", {}).get(
-        "title", "RCSS: Risk-Controlled Selective Segmentation with Size-Conditional Guarantees")}}
-    call("PUT", f"{BASE}/deposit/depositions/{dep_id}", a.token, data=meta)
+    md = dict(dep.get("metadata", {}))
+    # keep creators/description/license/keywords from the inherited draft; update version
+    md["version"] = "1.2.0"
+    md.pop("prereserve_doi", None)
+    call("PUT", f"{BASE}/deposit/depositions/{dep_id}", a.token, data={"metadata": md})
     pub = call("POST", f"{BASE}/deposit/depositions/{dep_id}/actions/publish", a.token)
     print("published:", pub.get("doi"), pub.get("links", {}).get("html"))
     print("concept DOI (always latest):", CONCEPT_DOI)

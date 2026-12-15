@@ -5,6 +5,10 @@ with Size-Conditional Guarantees."**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25141896.svg)](https://doi.org/10.5281/zenodo.25141896)
 
+Latest archived version (v1.2.0): DOI `10.5281/zenodo.25218639`
+(https://doi.org/10.5281/zenodo.25218639). The concept DOI above always resolves
+to the latest version.
+
 Software Heritage archive of v1.2.0: `swh:1:snp:8d998ce3f1b166f7022db58c70c3b5ffa796d1a3`
 (https://archive.softwareheritage.org/swh:1:snp:8d998ce3f1b166f7022db58c70c3b5ffa796d1a3).
 Previous snapshot (v1.1.9): `swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34`.
