@@ -2,6 +2,9 @@ name: publish-zenodo
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.zenodo_trigger'
 
 jobs:
   publish:
