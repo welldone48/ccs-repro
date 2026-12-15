@@ -7,8 +7,9 @@ with Size-Conditional Guarantees."**
 
 Software Heritage archive of v1.1.9: `swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34`
 (https://archive.softwareheritage.org/swh:1:snp:1c444af8956b976f90fd53448e33fda6db06cf34).
+Latest bundle: v1.2.0 (fine-grid seed replication and 296-point dense-grid convergence).
 
-The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 8.7 MB). It
+The complete bundle is [`repro_repo.zip`](repro_repo.zip) (about 13 MB). It
 contains:
 
 - training, threshold-count, CRC, PAC, tail, lesion-level, selective/RCSS,
@@ -20,7 +21,9 @@ contains:
   the plug-in, grid-resolution, and composition-shift checks (Supplement S33);
 - a threshold-grid audit (Supplement S34): fine-grid scripts and logs showing
   that the apparent strict-budget collapse of nnU-Net, DeepLabV3, and Swin-T
-  U-Net on the 0.01 grid is a resolution artifact;
+  U-Net on the 0.01 grid is a resolution artifact, together with fine-grid
+  three-seed replication for ISIC 2018 and the BUSI/HC18/ACDC cohorts and a
+  296-point dense-grid convergence check;
 - a Dockerfile, `requirements.txt`, an MIT license, a data-source list, and
   expected reference values for the main tables.
 
