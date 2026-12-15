@@ -31,9 +31,14 @@ contains:
 - a Dockerfile, `requirements.txt`, an MIT license, a data-source list, and
   expected reference values for the main tables.
 
-Outside the zip, the main branch also contains `checkpoints/cad_r16/seed{42,123,2024}/fold{0..4}_best.pt`,
-the 15 trained main-model checkpoints (CADUNet base=16 with completeness and ranking,
-1.94 M parameters, 7.8 MB each; excluded from the zip because of file-size limits).
+Outside the zip, the main branch also contains the trained checkpoints:
+`checkpoints/cad_r16/seed{42,123,2024}/fold{0..4}_best.pt` (15 main-model CAD-R16
+checkpoints, CADUNet base=16 with completeness and ranking, 1.94 M parameters,
+7.8 MB each), `checkpoints/baselines/{unet16,attn16,unetpp16}/` (15 baseline
+checkpoints), and `checkpoints/cohorts/seed42/{busi,hc18,acdc,deepcrack}/`
+(20 cohort UNet checkpoints; excluded from the zip because of file-size limits).
+Remaining large baselines and seed-123/2024 cohort checkpoints are available
+from the authors on request.
 
 ## Quick start
 
